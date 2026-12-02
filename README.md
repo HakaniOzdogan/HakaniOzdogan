@@ -120,9 +120,9 @@ Subnet calculator, port scanner, packet capture and live IDS in one UI. Core rul
 <br>
 
 - **[Multilingual Domain Classifier](https://github.com/HakaniOzdogan/go-weborganizer-proje4)**: XLM-RoBERTa, 64 categories in Turkish and English, phishing detection, active learning and label cleaning.
-- **[DavetiyeAI](https://github.com/HakaniOzdogan/Ai_Davetiye_Sistemi)**: Invitation design and order platform for print shops. Local LLM (Ollama + Qwen 2.5) text generation and print-ready PDF/X-1a output (CMYK, 300 DPI, bleed). pnpm/Turborepo monorepo.
+- **[DavetiyeAI](https://github.com/HakaniOzdogan/Ai_Davetiye_Sistemi)**: Invitation text generation and order management for print shops. A fully local LLM (Ollama + Qwen 2.5) streams the text over SSE, orders go through customer approval, and PDFs are produced by a BullMQ worker. pnpm/Turborepo monorepo.
 - **[Site Assistant](https://github.com/HakaniOzdogan/Site_Asistan)**: WhatsApp bot for apartment management. Claude classifies residents' messages (repair / dues / complaint) and managers track them in a web panel. FastAPI, Twilio, PostgreSQL.
-- **[Booth AI Filter](https://github.com/HakaniOzdogan/Klup_ai_gorunum)**: Real-time AI camera filter app for the Cyber Security & AI Society's booth week. Streamlit.
+- **[AI Photo Booth](https://github.com/HakaniOzdogan/Klup_ai_gorunum)**: Built for the Cyber Security & AI Society's booth week. Anime style transfer (AnimeGANv2 / ONNX) inside a branded frame, with a QR code to download the photo. Streamlit.
 
 </details>
 
