@@ -106,7 +106,7 @@ Subnet calculator, port scanner, packet capture and live IDS in one UI. Core rul
 
 | Role | What I delivered |
 |---|---|
-| **KongreHub**: Full-Stack Developer · *Freelance, team of 4* · Sep 2026 – now | Registration, accommodation, abstract review and payments for a national medical congress. Authored **60% of frontend / 44% of backend** commits. Next.js + Django REST, PostgreSQL, Redis/Celery, S3, GitHub Actions → Azure CI/CD. *(private client code)* |
+| **KongreHub**: Full-Stack Developer · *Freelance, team of 4* · Sep 2026 – now | Registration, accommodation, abstract review and payments for a national medical congress. Authored **60% of frontend / 44% of backend** commits. Next.js + Django REST, PostgreSQL, Redis/Celery, S3, GitHub Actions → Azure CI/CD. **[🌐 Live site](https://www.cocukhemsireligi2027.com/tr)** · *(private client code)* |
 | **EmlakVitrin**: Full-Stack Developer · *Freelance, solo* · Aug – Sep 2026 | Real-estate marketplace with **PostGIS + Leaflet radius search**, 14-module NestJS API and 32-page React UI delivered in 6 weeks. Socket.io notifications, S3 presigned uploads. *(private client code)* |
 | **Arjeta**: Software Engineering Intern (Go) · Jul 2026 | [Subnet Workbench](https://github.com/HakaniOzdogan/Go_Ip_Planner), [XLM-RoBERTa domain classifier](https://github.com/HakaniOzdogan/go-weborganizer-proje4) (64 categories, TR/EN), [DNS Checker](https://github.com/HakaniOzdogan/Go_Dns_Checker), [SQL Runner with audit log](https://github.com/HakaniOzdogan/Go_Sorgu_denetim). |
 | **TEKNOFEST 2026 · Çelikkubbe**: Software Team · Mar – Apr 2026 | Simulation and performance-logging module for the YOLOv8 + OpenCV target detection pipeline. |
